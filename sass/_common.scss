@@ -2709,8 +2709,6 @@ treeview.view {
         outline: none;
         transition: none;
 
-        &:focus { @include button(focused); }
-
         &:selected {
           color: $menu_selected_fg_color;
           background: $menu_selected_bg_color;
