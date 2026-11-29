@@ -801,7 +801,9 @@ button {
           @include button(flat-active);
         }
       }
-      &:focus:not(:hover):not(:checked) { background-color: transparent; box-shadow: none;} // FIXME needs some kind of focus indication
+      &:focus:not(:hover):not(:checked) {
+        @include button(focused);
+      } // FIXME needs some kind of focus indication
       &:checked { @include button(flat-active); }
       &:backdrop:checked { @include button(backdrop-flat-active); }
       &:checked:hover { @include button(flat-hover); }
@@ -1382,7 +1384,6 @@ spinbutton {
       image { color: inherit; }
 
       &:hover { color: $selected_bg_color; }
-      &:focus { @include button(focused); }
     }
   }
 
