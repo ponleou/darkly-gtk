@@ -802,6 +802,7 @@ button {
         }
       }
       &:focus:not(:hover):not(:checked) {
+        background-color: red !important;
       } // FIXME needs some kind of focus indication
       &:checked { @include button(flat-active); }
       &:backdrop:checked { @include button(backdrop-flat-active); }
