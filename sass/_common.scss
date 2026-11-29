@@ -1382,6 +1382,7 @@ spinbutton {
       image { color: inherit; }
 
       &:hover { color: $selected_bg_color; }
+      &:focus { @include button(focused); }
     }
   }
 
